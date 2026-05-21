@@ -67,7 +67,7 @@ function Projects() {
     >
 
       {/* HEADER */}
-      <div className='flex flex-col items-center mb-5'>
+      <div className='flex flex-col items-center mb-5 lg:mt-10'>
         <h1 className='text-2xl sm:text-4xl font-bold mb-2 text-center'>
           Projects
           <span className='underline underline-offset-4 decoration-2 font-light'>
