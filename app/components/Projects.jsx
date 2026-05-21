@@ -67,7 +67,7 @@ function Projects() {
     >
 
       {/* HEADER */}
-      <div className='flex flex-col items-center mb-10'>
+      <div className='flex flex-col items-center mb-5'>
         <h1 className='text-2xl sm:text-4xl font-bold mb-2 text-center'>
           Projects
           <span className='underline underline-offset-4 decoration-2 font-light'>
@@ -83,7 +83,7 @@ function Projects() {
 
       {/* ARROWS */}
       <div className='flex justify-between items-center mb-6'>
-        <h2 className='text-sm font-semibold text-gray-700 sm:text-base'>
+        <h2 className='text-sm font-semibold text-gray-700 sm:px-8 sm:text-base'>
           Featured Projects
         </h2>
 
