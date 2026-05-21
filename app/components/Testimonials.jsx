@@ -28,7 +28,7 @@ function Testimonials() {
       </div>
 
       {/* Testimonials */}
-      <div className='flex flex-col lg:flex-row justify-center items-center gap-8 w-full'>
+      <div className='flex flex-col sm:flex-row justify-center items-center gap-8 w-full'>
 
         <div className='w-[340px] border-none shadow-xl rounded px-8 py-12 text-center'>
           <img src='Pic1.jpg' alt='' className='w-20 h-20 mx-auto mb-4' />

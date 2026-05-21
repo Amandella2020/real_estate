@@ -10,7 +10,7 @@ function Projects() {
     { img: "house4.jfif", title: "Skyline Haven", price: "2,50,000", location: "California" },
     { img: "house10.webp", title: "Vista Verde", price: "2,50,000", location: "San Francisco" },
     { img: "house5.jfif", title: "Serenity Suites", price: "2,50,000", location: "Chicago" },
-    { img: "house.jpg", title: "Central Square", price: "2,50,000", location: "Los Angeles" },
+    { img: "house13.jfif", title: "Central Square", price: "2,50,000", location: "Los Angeles" },
     { img: "house9.webp", title: "Pluto Cagen", price: "2,50,000", location: "San Francisco" },
     { img: "house06.webp", title: "Optus Cape", price: "2,50,000", location: "California" },
     { img: "house11.webp", title: "Optus Cape", price: "2,50,000", location: "California" },
@@ -125,7 +125,7 @@ function Projects() {
 
                 <img
                   src={card.img}
-                  className='w-full h-[400px] object-cover rounded-xl'
+                  className='w-full h-[300px] object-cover rounded-xl'
                 />
 
                 <div className='absolute left-0 right-0 bottom-5 flex justify-center'>
