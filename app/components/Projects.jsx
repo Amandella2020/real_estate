@@ -83,7 +83,7 @@ function Projects() {
 
       {/* ARROWS */}
       <div className='flex justify-between items-center mb-6'>
-        <h2 className='text-xl font-semibold text-gray-700'>
+        <h2 className='text-sm font-semibold text-gray-700 sm:text-base'>
           Featured Projects
         </h2>
 
