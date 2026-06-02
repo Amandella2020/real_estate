@@ -1,5 +1,9 @@
+'use client'
+
 import React from 'react'
 import { motion } from 'framer-motion'
+import CountUp from 'react-countup'
+
 
 function About() {
   return (
@@ -27,7 +31,7 @@ function About() {
         <img
           src='House3-2.jpg'
           alt=''
-          className='w-[85%] sm:w-[70%] md:w-1/2 lg:w-[45%] mx-auto object-cover rounded-lg'
+          className='w-[65%] sm:w-[50%] md:w-1/2 lg:w-[45%] max-h-[250px] sm:max-h-[350px] md:max-h-none mx-auto object-cover rounded-lg'
         />
 
         {/* TEXT */}
@@ -35,22 +39,30 @@ function About() {
 
           <div className='grid grid-cols-2 gap-6 md:gap-10 w-full 2xl:pr-28 mt-6 md:mt-0'>
             <div>
-              <p className='text-4xl font-medium text-gray-800'>10+</p>
+              <p className='text-4xl font-medium text-gray-800'>
+                <CountUp end={10} duration={2}     enableScrollSpy scrollSpyOnce />+
+              </p>
               <p>Years of Excellence</p>
             </div>
 
             <div>
-              <p className='text-4xl font-medium text-gray-800'>12+</p>
+              <p className='text-4xl font-medium text-gray-800'>
+                <CountUp end={12} duration={2} enableScrollSpy scrollSpyOnce />+
+              </p>
               <p>Project Completed</p>
             </div>
 
             <div>
-              <p className='text-4xl font-medium text-gray-800'>20+</p>
+              <p className='text-4xl font-medium text-gray-800'>
+                <CountUp end={20} duration={2}enableScrollSpy scrollSpyOnce />+
+              </p>
               <p>Mn. Sq. Ft. Delivered</p>
             </div>
 
             <div>
-              <p className='text-4xl font-medium text-gray-800'>25+</p>
+              <p className='text-4xl font-medium text-gray-800'>
+                <CountUp end={25} duration={2} enableScrollSpy scrollSpyOnce />+
+                </p>
               <p>Ongoing Projects</p>
             </div>
           </div>

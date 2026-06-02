@@ -7,7 +7,7 @@ import{motion} from 'framer-motion'
 
 const Contact = () => {
 
-    const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(false);
   const [showMessage, setShowMessage] = useState("");
 
   const handleSubmit = async (e) => {
@@ -32,6 +32,7 @@ const Contact = () => {
         body: JSON.stringify({ name, email, message }),
       });
 
+      const data = await res.json();
       if (res.ok) {
         setShowMessage("Message sent successfully");
         e.target.reset();
@@ -40,11 +41,14 @@ const Contact = () => {
         setTimeout(() => {
           setShowMessage("");
         }, 2000);
+      }else{
+         setShowMessage(data.message || "Failed to send message");
       }
+
+
     } catch (error) {
       console.error(error);
-      } finally {
-      setLoading(false);
+     setShowMessage("Something went wrong")
     }
   };
 
