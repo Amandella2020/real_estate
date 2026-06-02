@@ -1,11 +1,17 @@
 'use client'
 
-import React from 'react'
+import React, {useState} from 'react'
 import { motion } from 'framer-motion'
 import CountUp from 'react-countup'
 
 
+
+
 function About() {
+
+  const [showAbout, setShowAbout] = useState(false);
+
+  
   return (
     <motion.div
       initial={{ opacity: 0, x: 200 }}
@@ -16,6 +22,7 @@ function About() {
       className='flex flex-col items-center justify-center container mx-auto p-10 md:px-15 lg:px-32 w-full overflow-hidden'
       id='About'
     >
+   
 
       <h1 className='text-2xl sm:text-4xl font-bold mb-2'>
         About <span className='underline underline-offset-4 decoration-2 font-light'>Our Brand</span>
@@ -71,12 +78,77 @@ function About() {
             Lorem Ipsum is simply dummy text of the printing and typesetting industry.
           </p>
 
-          <button className='bg-blue-600 text-white px-8 py-2 rounded'>
+          <button  onClick={() => setShowAbout(true)} className='bg-blue-600 text-white px-6 py-2 rounded'>
             Learn more
           </button>
 
         </div>
       </div>
+
+    {showAbout && (
+  <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
+    <div className="bg-white rounded-xl max-w-3xl w-full p-8 max-h-[80vh] overflow-y-auto relative">
+
+      <button
+        onClick={() => setShowAbout(false)}
+        className="absolute top-4 right-4 text-gray-500 hover:text-black text-2xl"
+      >
+        ×
+      </button>
+
+      <h1 className='text-2xl sm:text-4xl font-bold mb-2 text-center'> About
+        <span className='underline underline-offset-4 decoration-2 font-light'>
+            {" "}Our Company
+        </span>
+        </h1>
+
+      <p className="text-gray-600 mb-4">
+        Welcome to our company, where we are committed to helping
+        individuals, families, and investors find the perfect property
+        to meet their needs. With a passion for excellence and a deep
+        understanding of the real estate market, we provide trusted
+        guidance and professional services every step of the way.
+      </p>
+
+      <p className="text-gray-600 mb-4">
+        Our mission is to make property buying, selling, and investing
+        a seamless and rewarding experience. Whether you are searching
+        for your dream home, looking to sell a property, or exploring
+        investment opportunities, our experienced team is dedicated to
+        delivering personalized solutions tailored to your goals.
+      </p>
+
+      <p className="text-gray-600 mb-4">
+        We pride ourselves on integrity, transparency, and customer
+        satisfaction. By combining market expertise with innovative
+        strategies, we help our clients make informed decisions and
+        achieve the best possible outcomes.
+      </p>
+
+      <h3 className="text-xl font-semibold mt-6 mb-3">
+        Why Choose Us?
+      </h3>
+
+      <ul className="list-disc pl-6 text-gray-600 space-y-2">
+        <li>Professional and experienced team</li>
+        <li>Personalized client-focused service</li>
+        <li>Deep knowledge of the local market</li>
+        <li>Transparent and trustworthy guidance</li>
+        <li>Commitment to delivering exceptional results</li>
+      </ul>
+
+      <div className="mt-8">
+        <button
+          onClick={() => setShowAbout(false)}
+          className="bg-blue-600 text-white px-6 py-2 rounded-lg"
+        >
+          Close
+        </button>
+      </div>
+
+    </div>
+  </div>
+      )}
 
     </motion.div>
   )

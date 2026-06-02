@@ -9,6 +9,7 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
 
+
 export default function Home() {
   return (
     <div className='w-full overflow-hidden'>
@@ -19,6 +20,7 @@ export default function Home() {
 <Testimonials/>
 <Contact/>
 <Footer/>
+
 
 
 
